@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 355" role="img" aria-label="AaRr Global Educare">
+  <defs>
+    <!-- Outer swoosh / 'a' bowl gradient: blue → teal → green -->
+    <linearGradient id="outerRing" x1="5%" y1="5%" x2="95%" y2="95%">
+      <stop offset="0%"   stop-color="#2B66B1"/>
+      <stop offset="45%"  stop-color="#32C6C6"/>
+      <stop offset="100%" stop-color="#7BC242"/>
+    </linearGradient>
+
+    <!-- Inner blue ring gradient -->
+    <linearGradient id="innerRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#1a4a9a"/>
+      <stop offset="100%" stop-color="#2B66B1"/>
+    </linearGradient>
+
+    <!-- Globe radial gradient -->
+    <radialGradient id="globeGrad" cx="38%" cy="32%" r="62%">
+      <stop offset="0%"   stop-color="#72cdf4"/>
+      <stop offset="38%"  stop-color="#2d92cc"/>
+      <stop offset="100%" stop-color="#174e90"/>
+    </radialGradient>
+
+    <!-- Clip path for globe content -->
+    <clipPath id="gc">
+      <circle cx="186" cy="179" r="73"/>
+    </clipPath>
+
+    <!-- Text path for arced heading -->
+    <path id="arcPath" d="M 46,132 A 152,152 0 0 1 328,118"/>
+  </defs>
+
+  <!-- ═══════════════════════════════════════════
+       ARC TEXT: "AaRr Global"
+  ═══════════════════════════════════════════ -->
+  <text font-family="'Arial Black', 'Arial', sans-serif" font-weight="900">
+    <textPath href="#arcPath" startOffset="3%">
+      <tspan font-size="37" fill="#2B66B1">AaRr </tspan><tspan font-size="37" fill="#7BC242">Global</tspan>
+    </textPath>
+  </text>
+
+  <!-- ═══════════════════════════════════════════
+       OUTER RING / BOWL OF THE 'a'
+       Large arc ~300° (open on upper-right)
+       Blue → teal → green gradient stroke
+  ═══════════════════════════════════════════ -->
+  <path
+    d="M 278,117 A 113,113 0 1 0 278,241"
+    fill="none"
+    stroke="url(#outerRing)"
+    stroke-width="21"
+    stroke-linecap="round"
+  />
+
+  <!-- STEM of the 'a': straight right side, curving at bottom -->
+  <path
+    d="M 278,180 L 278,258 Q 279,288 255,290"
+    fill="none"
+    stroke="#7BC242"
+    stroke-width="21"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Inner concentric blue arc ring (inside the outer ring) -->
+  <path
+    d="M 257,125 A 88,88 0 1 0 257,233"
+    fill="none"
+    stroke="url(#innerRing)"
+    stroke-width="5"
+    stroke-linecap="round"
+    opacity="0.55"
+  />
+
+  <!-- ═══════════════════════════════════════════
+       GLOBE
+  ═══════════════════════════════════════════ -->
+  <circle cx="186" cy="179" r="73" fill="url(#globeGrad)"/>
+
+  <!-- Continent: Eurasia / large landmass (top) -->
+  <path
+    d="M 143,151 Q 154,133 169,138 Q 179,127 190,134
+       Q 201,127 211,136 Q 225,132 228,150
+       Q 232,167 219,177 Q 208,185 196,179
+       Q 185,185 174,177 Q 157,179 148,165
+       Q 140,158 143,151Z"
+    fill="#7BC242" opacity="0.88" clip-path="url(#gc)"
+  />
+  <!-- Continent: Africa-like (centre-bottom) -->
+  <path
+    d="M 170,183 Q 182,175 193,180 Q 204,185 207,199
+       Q 211,215 203,228 Q 195,238 184,236
+       Q 172,233 168,219 Q 163,202 170,183Z"
+    fill="#7BC242" opacity="0.83" clip-path="url(#gc)"
+  />
+  <!-- Continent: Australia / small eastern landmass -->
+  <path
+    d="M 210,190 Q 224,186 228,200 Q 224,213 212,210 Q 205,202 210,190Z"
+    fill="#7BC242" opacity="0.76" clip-path="url(#gc)"
+  />
+  <!-- Continent: small western blob (Americas hint) -->
+  <path
+    d="M 138,170 Q 150,166 149,183 Q 143,190 135,183 Q 133,175 138,170Z"
+    fill="#7BC242" opacity="0.71" clip-path="url(#gc)"
+  />
+
+  <!-- Globe grid lines (subtle) -->
+  <ellipse cx="186" cy="179" rx="73" ry="26"  fill="none" stroke="rgba(255,255,255,0.20)" stroke-width="1.2" clip-path="url(#gc)"/>
+  <ellipse cx="186" cy="179" rx="73" ry="51"  fill="none" stroke="rgba(255,255,255,0.13)" stroke-width="1"   clip-path="url(#gc)"/>
+  <line x1="186" y1="106" x2="186" y2="252"   stroke="rgba(255,255,255,0.13)" stroke-width="1" clip-path="url(#gc)"/>
+  <line x1="113" y1="179" x2="259" y2="179"   stroke="rgba(255,255,255,0.16)" stroke-width="1" clip-path="url(#gc)"/>
+
+  <!-- ═══════════════════════════════════════════
+       WHITE DIAGONAL SWOOSH LINES
+       (signature brand element through globe)
+  ═══════════════════════════════════════════ -->
+  <path
+    d="M 150,112 C 173,150 169,170 153,244"
+    fill="none" stroke="white" stroke-width="10" stroke-linecap="round"
+    opacity="0.94" clip-path="url(#gc)"
+  />
+  <path
+    d="M 164,109 C 188,148 184,168 167,242"
+    fill="none" stroke="white" stroke-width="6.5" stroke-linecap="round"
+    opacity="0.76" clip-path="url(#gc)"
+  />
+
+  <!-- Globe outer highlight ring -->
+  <circle cx="186" cy="179" r="73" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="2"/>
+
+  <!-- ═══════════════════════════════════════════
+       "Solutions" VERTICAL TEXT (right side)
+       Reads top-to-bottom, rotated 90°
+  ═══════════════════════════════════════════ -->
+  <text
+    transform="translate(395,108) rotate(90)"
+    font-family="'Arial Black', 'Arial', sans-serif"
+    font-weight="900"
+    font-size="30"
+    fill="#2B66B1"
+    text-anchor="start"
+  >Solutions</text>
+
+  <!-- ═══════════════════════════════════════════
+       DIVIDER + TAGLINE
+  ═══════════════════════════════════════════ -->
+  <line x1="38" y1="313" x2="392" y2="313" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text
+    x="215" y="339"
+    font-family="'Arial', sans-serif"
+    font-size="18"
+    font-weight="700"
+    fill="#111111"
+    text-anchor="middle"
+    letter-spacing="0.5"
+  >Wheel of Relationships</text>
+</svg>
